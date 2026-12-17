@@ -53,7 +53,7 @@ Quatre projets, de la gestion hospitalière à la numérisation de la tontine. C
 
 ## Parcours
 
-- **Depuis avril 2026** : développeur ERP (Odoo 17), Wend Panga Industries, PME industrielle, Bobo-Dioulasso.
+- **Depuis avril 2026** : développeur ERP (Odoo 17), PME industrielle, Bobo-Dioulasso.
 - **Août à novembre 2025** : stage de fin de cycle au Centre Médical Ibn Nafis, Bobo-Dioulasso. Conçu et développé seul le système d'information du centre (Django, PostgreSQL), utilisé par le personnel : dossier patient, consultations, prescriptions, hospitalisation, laboratoire et caisse.
 - **2026-2027** : Master 1 en sciences des données, École Supérieure d'Informatique, Université Nazi Boni, en cours.
 - **2022-2026** : Licence d'informatique, ingénierie des systèmes d'information, École Supérieure d'Informatique, Université Nazi Boni, mention bien.

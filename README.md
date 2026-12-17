@@ -1,6 +1,6 @@
 <h1 align="center">Boukaré GANAME</h1>
 
-<p align="center">Développeur full-stack · Odoo 17 · Python · TypeScript<br>Bobo-Dioulasso, Burkina Faso (UTC)</p>
+<p align="center">Développeur full-stack · Python · TypeScript · PostgreSQL<br>Bobo-Dioulasso, Burkina Faso (UTC)</p>
 
 <p align="center">
   <a href="https://boukareganame.me">boukareganame.me</a> ·
@@ -12,7 +12,7 @@
 
 <a href="https://boukareganame.me/fr"><img src="https://boukareganame.me/fr/opengraph-image" alt="Boukaré GANAME, développeur full-stack : du registre au système." width="100%"></a>
 
-Développeur full-stack : l'ERP Odoo 17 d'une PME industrielle depuis avril 2026, le système d'information d'un centre médical en stage de fin de cycle, un SaaS de gestion scolaire multi-établissement avec paiement mobile money en projet personnel. Spécification avant le code, CI et revue de code sur chaque projet. Master 1 en sciences des données en cours, à temps partiel.
+Développeur full-stack : le système d'information d'un centre médical en stage de fin de cycle, un SaaS de gestion scolaire multi-établissement avec paiement mobile money en projet personnel. Spécification avant le code, CI et revue de code sur chaque projet. Master 1 en sciences des données en cours.
 
 *[English version below.](#english)*
 
@@ -53,7 +53,6 @@ Quatre projets, de la gestion hospitalière à la numérisation de la tontine. C
 
 ## Parcours
 
-- **Depuis avril 2026** : développeur ERP (Odoo 17), PME industrielle, Bobo-Dioulasso.
 - **Août à novembre 2025** : stage de fin de cycle au Centre Médical Ibn Nafis, Bobo-Dioulasso. Conçu et développé seul le système d'information du centre (Django, PostgreSQL), utilisé par le personnel : dossier patient, consultations, prescriptions, hospitalisation, laboratoire et caisse.
 - **2026-2027** : Master 1 en sciences des données, École Supérieure d'Informatique, Université Nazi Boni, en cours.
 - **2022-2026** : Licence d'informatique, ingénierie des systèmes d'information, École Supérieure d'Informatique, Université Nazi Boni, mention bien.
@@ -76,9 +75,9 @@ Ouvert aux opportunités. Le moyen le plus simple reste l'e-mail, [boukarganame@
 
 ## English
 
-**Full-stack Developer · Odoo 17 · Python · TypeScript · Bobo-Dioulasso, Burkina Faso (UTC)**
+**Full-stack Developer · Python · TypeScript · PostgreSQL · Bobo-Dioulasso, Burkina Faso (UTC)**
 
-Full-stack developer: the Odoo 17 ERP of an industrial SME since April 2026, a medical centre's information system during a final-year internship, a multi-tenant school management SaaS with mobile-money payments as a personal project. Specification before code, CI and code review on every project. MSc in Data Science (year 1) in progress, part-time.
+Full-stack developer: a medical centre's information system during a final-year internship, a multi-tenant school management SaaS with mobile-money payments as a personal project. Specification before code, CI and code review on every project. MSc in Data Science (year 1) in progress.
 
 **Projects** (each case study on the site tells the starting problem, the decisions and the result):
 
